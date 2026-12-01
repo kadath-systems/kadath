@@ -1,0 +1,9 @@
+{
+ "version": "0.6.6",
+ "board": "waveshare-s3-128",
+ "size": 2703376,
+ "sha256": "63d3759be8971094781c36ec59a880c04af0866e5e95bfb61cf71e662febbcc8",
+ "url": "https://kadath-systems.github.io/kadath/firmware/waveshare-s3-128-0.6.6.bin",
+ "notes": "The watch's ground is now the K in glass in its smoke, the same picture as the phone, the PC and the Pi.",
+ "signature": "MEUCID9vb8NgnRQSiPpMMYLvIL+CpXNxL5Wk/WiPe94DOlutAiEA93+mYbCNVsrgEdbEBbU4XdAetxIjXPwLe97/OQ0Afb4="
+}
