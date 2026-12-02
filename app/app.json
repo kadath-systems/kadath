@@ -1,8 +1,8 @@
 {
- "version": "0.135.39",
- "build": 2284,
- "apk": "kadath-0.135.39.apk",
- "size": 60344233,
- "sha256": "f23eb9f300046e09dcb594c4da2be37c089627a4015cc8e4cce7c0e81c383a20",
- "notes": "Kadath's new look: your picture of the K in glass in its smoke behind every screen and as the phone's wallpaper (More > App > Kadath's wallpaper)."
+ "version": "0.135.40",
+ "build": 2285,
+ "apk": "kadath-0.135.40.apk",
+ "size": 60353809,
+ "sha256": "df03d7eadb70f0648632063358575305c57b1b999bcbdec9f83c5ea6a76652e6",
+ "notes": "The phone chooses its processor cores by itself (four when cool, three when warm, then by its own measured speeds); the quick model's exam judges small groups by the total"
 }
