@@ -1,7 +1,7 @@
 {
- "version": "0.8.82",
- "exe": "KadathCompanion-0.8.82.exe",
- "size": 52869628,
- "sha256": "cdd94a35119e7fb45410d61d61f7546a6ff8ab9afaf41d665cc0342814956bb6",
- "notes": "Each night's training candidate sits its exam so the night learns which training recipe works best; adopting stays your word"
+ "version": "0.8.83",
+ "exe": "KadathCompanion-0.8.83.exe",
+ "size": 52870429,
+ "sha256": "3df51c5f85bd5e1da6bd1b9b02abaea8cbb88e429170b2d8daccac550b99c27b",
+ "notes": "Its own AI no longer loads and lets go of its brain over and over when the computer is short of memory: its brain's own size is counted before its work begins again"
 }
