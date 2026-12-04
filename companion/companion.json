@@ -1,7 +1,7 @@
 {
- "version": "0.8.83",
- "exe": "KadathCompanion-0.8.83.exe",
- "size": 52870429,
- "sha256": "3df51c5f85bd5e1da6bd1b9b02abaea8cbb88e429170b2d8daccac550b99c27b",
- "notes": "Its own AI no longer loads and lets go of its brain over and over when the computer is short of memory: its brain's own size is counted before its work begins again"
+ "version": "0.8.84",
+ "exe": "KadathCompanion-0.8.84.exe",
+ "size": 52894781,
+ "sha256": "fb3df7bd3bd502a759bf9d17e8e459a229e55df30e1334cf9e4c7d990fe5c2cf",
+ "notes": "Your phone pairs with this computer by one scan on the same Wi-Fi, with no broker. Printers at another place through your Bambu account. P2S read whole. Safer updates, a backup without a watch, clearer words when there is no watch."
 }
