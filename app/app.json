@@ -1,8 +1,8 @@
 {
- "version": "0.135.40",
- "build": 2285,
- "apk": "kadath-0.135.40.apk",
- "size": 60353809,
- "sha256": "df03d7eadb70f0648632063358575305c57b1b999bcbdec9f83c5ea6a76652e6",
- "notes": "The phone chooses its processor cores by itself (four when cool, three when warm, then by its own measured speeds); the quick model's exam judges small groups by the total"
+ "version": "0.135.42",
+ "build": 2287,
+ "apk": "kadath-0.135.42.apk",
+ "size": 60369773,
+ "sha256": "cddc6aad6894947023d627dfc5eb9df2cfc1c2447bcdc132f479e55211b47e15",
+ "notes": "Pair your PC with one scan on the same Wi-Fi, with no broker. P2S: its chamber is shown and its camera says what it is. A print the printer refuses is said at once. Clearer words on a phone without a watch. Its own work runs only with the screen off."
 }
