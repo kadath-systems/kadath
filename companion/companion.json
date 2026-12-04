@@ -1,7 +1,7 @@
 {
- "version": "0.8.84",
- "exe": "KadathCompanion-0.8.84.exe",
- "size": 52894781,
- "sha256": "fb3df7bd3bd502a759bf9d17e8e459a229e55df30e1334cf9e4c7d990fe5c2cf",
- "notes": "Your phone pairs with this computer by one scan on the same Wi-Fi, with no broker. Printers at another place through your Bambu account. P2S read whole. Safer updates, a backup without a watch, clearer words when there is no watch."
+ "version": "0.8.85",
+ "exe": "KadathCompanion-0.8.85.exe",
+ "size": 52895505,
+ "sha256": "26be3876a251c424a304a33790dffb74f3e7b55d2b33e113520f392e73386ca7",
+ "notes": "Your phone pairs with this computer by one scan on the same Wi-Fi, with no broker. Printers at another place through your Bambu account. P2S read whole. Safer updates, a backup without a watch, one window for everything."
 }
