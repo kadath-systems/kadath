@@ -1,7 +1,7 @@
 {
- "version": "0.8.86",
- "exe": "KadathCompanion-0.8.86.exe",
- "size": 52926395,
- "sha256": "b03080b9f6fd121ea5d4d8d758ebbdb027aebeabd70d4a69988d098bd73c17ae",
- "notes": "A P1S's chamber worked out on this computer without a watch: the model of the whole box, measured by the idle nozzle while preheating, readiness for the filament loaded, the bed's place from the job's file; in the printer's card, with your own thermometer to correct it."
+ "version": "0.8.87",
+ "exe": "KadathCompanion-0.8.87.exe",
+ "size": 52929774,
+ "sha256": "1e27c6c5c939986970178fa9ddac574324eb7afb503a0a46aad07f71f7b50549",
+ "notes": "The slicer studio refuses to send a file to print on a spool of another plastic than it was sliced for, and says so under the spool choice. ABS-GF has its own settings. The fan over bridges and overhangs is the filament's own. Pause and Stop on the Home view's printer card while a print runs."
 }
