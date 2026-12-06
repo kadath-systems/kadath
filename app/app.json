@@ -1,8 +1,8 @@
 {
- "version": "0.135.42",
- "build": 2287,
- "apk": "kadath-0.135.42.apk",
- "size": 60369773,
- "sha256": "cddc6aad6894947023d627dfc5eb9df2cfc1c2447bcdc132f479e55211b47e15",
- "notes": "Pair your PC with one scan on the same Wi-Fi, with no broker. P2S: its chamber is shown and its camera says what it is. A print the printer refuses is said at once. Clearer words on a phone without a watch. Its own work runs only with the screen off."
+ "version": "0.135.43",
+ "build": 2288,
+ "apk": "kadath-0.135.43.apk",
+ "size": 60383213,
+ "sha256": "57cda816e5dc656841a9923744187b5cb387635db79217dda953cdd9ca81250c",
+ "notes": "A P1S's chamber worked out on the phone with no watch and no PC: measured by the idle nozzle while preheating, whether it is ready for the filament loaded and in how many minutes, a notification when it is. Tap the chamber gauge to see how the figure came about or to set it from a thermometer."
 }
