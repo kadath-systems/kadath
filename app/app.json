@@ -1,8 +1,8 @@
 {
- "version": "0.135.44",
- "build": 2289,
- "apk": "kadath-0.135.44.apk",
- "size": 60389765,
- "sha256": "bd65e03e955d4d8f94003150ff1284ec5ceefceaaa401a83772d4c0913952444",
- "notes": "A file sliced for one plastic no longer starts quietly on a spool of another: the print screen says it first and asks. A new slice is for the spool the model stands on, never an empty one by default. ABS-GF has its own settings. The fan over bridges and overhangs is the filament's own."
+ "version": "0.135.45",
+ "build": 2290,
+ "apk": "kadath-0.135.45.apk",
+ "size": 60390969,
+ "sha256": "80551629f6d9a7c2d81c4c8df792f09691c95383ee5162903dcf1eb09fdd4bc9",
+ "notes": "Away from home the phone reaches your PC through your own broker again (More > This PC keeps the switch to hold it to the home Wi-Fi), so printers on the PC's network are seen and controlled from anywhere while the PC is on. The phone holds a printer's link through the PC with far less traffic."
 }
