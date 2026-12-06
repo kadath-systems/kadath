@@ -1,8 +1,8 @@
 {
- "version": "0.135.45",
- "build": 2290,
- "apk": "kadath-0.135.45.apk",
- "size": 60390969,
- "sha256": "80551629f6d9a7c2d81c4c8df792f09691c95383ee5162903dcf1eb09fdd4bc9",
- "notes": "Away from home the phone reaches your PC through your own broker again (More > This PC keeps the switch to hold it to the home Wi-Fi), so printers on the PC's network are seen and controlled from anywhere while the PC is on. The phone holds a printer's link through the PC with far less traffic."
+ "version": "0.135.46",
+ "build": 2291,
+ "apk": "kadath-0.135.46.apk",
+ "size": 60391005,
+ "sha256": "74d2c776feb3a7d62becd9bd60933135834236dd619c4503cdb8f33f1b10b404",
+ "notes": "Away from a printer's Wi-Fi its page says why each way was not it (your watch, your PC, Bambu Cloud), pictures through your own broker come every 5 minutes instead of every 15 seconds (a tap asks one now), and the chip names the way the link goes."
 }
