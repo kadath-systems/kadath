@@ -1,8 +1,8 @@
 {
- "version": "0.135.47",
- "build": 2292,
- "apk": "kadath-0.135.47.apk",
- "size": 60396269,
- "sha256": "a3caa6dc89edfb46d863a979789c4dd8964c7c1756c6e16c6466dcf0a830aa89",
- "notes": "Your PC's messages (Claude's replies, the camera checks of a print) reach the phone without the watch, over the Wi-Fi you share or your own broker, so ntfy is needed only when the phone cannot be reached. A watch that stays silent is looked for less and less often."
+ "version": "0.136.0",
+ "build": 2293,
+ "apk": "kadath-0.136.0.apk",
+ "size": 60480093,
+ "sha256": "d83a126f09057b4648663f70253f7c8cea0e899520b9551a97edc425de5f98a0",
+ "notes": "The printer in 3D on its page, by the controls: the print as it has grown from the job's own file, the layer in hand laid move by move, the head and the bed where they are, the AMS with your spools; parts named at a tap and lit on errors; three views and a screen of its own"
 }
