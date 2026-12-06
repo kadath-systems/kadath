@@ -1,8 +1,8 @@
 {
- "version": "0.135.43",
- "build": 2288,
- "apk": "kadath-0.135.43.apk",
- "size": 60383213,
- "sha256": "57cda816e5dc656841a9923744187b5cb387635db79217dda953cdd9ca81250c",
- "notes": "A P1S's chamber worked out on the phone with no watch and no PC: measured by the idle nozzle while preheating, whether it is ready for the filament loaded and in how many minutes, a notification when it is. Tap the chamber gauge to see how the figure came about or to set it from a thermometer."
+ "version": "0.135.44",
+ "build": 2289,
+ "apk": "kadath-0.135.44.apk",
+ "size": 60389765,
+ "sha256": "bd65e03e955d4d8f94003150ff1284ec5ceefceaaa401a83772d4c0913952444",
+ "notes": "A file sliced for one plastic no longer starts quietly on a spool of another: the print screen says it first and asks. A new slice is for the spool the model stands on, never an empty one by default. ABS-GF has its own settings. The fan over bridges and overhangs is the filament's own."
 }
