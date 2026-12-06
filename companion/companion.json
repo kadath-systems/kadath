@@ -1,7 +1,7 @@
 {
- "version": "0.8.87",
- "exe": "KadathCompanion-0.8.87.exe",
- "size": 52929774,
- "sha256": "1e27c6c5c939986970178fa9ddac574324eb7afb503a0a46aad07f71f7b50549",
- "notes": "The slicer studio refuses to send a file to print on a spool of another plastic than it was sliced for, and says so under the spool choice. ABS-GF has its own settings. The fan over bridges and overhangs is the filament's own. Pause and Stop on the Home view's printer card while a print runs."
+ "version": "0.8.88",
+ "exe": "KadathCompanion-0.8.88.exe",
+ "size": 52937728,
+ "sha256": "902629d443e4090ab0b153c2e3f637acf901bc07cfa345c2d09eb02912520270",
+ "notes": "Your phone's way to this computer from another network, mended: this computer and another Kadath with the same pairing (a Raspberry Pi) no longer throw each other off your broker, a printer's live state through the broker is only what changed (about twenty times less traffic), and Kadath's health says how that way stands."
 }
