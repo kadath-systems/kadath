@@ -1,7 +1,7 @@
 {
- "version": "0.8.89",
- "exe": "KadathCompanion-0.8.89.exe",
- "size": 52945396,
- "sha256": "568dd0ade36039a8c874ba34fbf2b23a67e4182a1e13e37da4f8c6997272d381",
- "notes": "This computer hands its messages (Claude's replies, the camera checks of a print) to your phone itself, over the Wi-Fi you share or your own broker, so ntfy is used only when the phone cannot be reached. Its own AI no longer piles up status requests when the computer is short of memory."
+ "version": "0.8.90",
+ "exe": "KadathCompanion-0.8.90.exe",
+ "size": 52958011,
+ "sha256": "f0ef8922bdc918b786f6c0f055ca62cf2df04d9e9563198bfbd98e14c7c3612e",
+ "notes": "A running print's file is read from the printer's card when this computer has no copy, and the print is sent to the watch for its new 3D view: each object where it stands, every layer, the head's real path."
 }
