@@ -1,7 +1,7 @@
 {
- "version": "0.8.90",
- "exe": "KadathCompanion-0.8.90.exe",
- "size": 52958011,
- "sha256": "f0ef8922bdc918b786f6c0f055ca62cf2df04d9e9563198bfbd98e14c7c3612e",
- "notes": "A running print's file is read from the printer's card when this computer has no copy, and the print is sent to the watch for its new 3D view: each object where it stands, every layer, the head's real path."
+ "version": "0.8.91",
+ "exe": "KadathCompanion-0.8.91.exe",
+ "size": 52986010,
+ "sha256": "43e5da4ed7e01bfdef22480e8c0b96aa11e8136b1ae4fa18c4362472263bee24",
+ "notes": "The printer in 3D in the window: its frame, plate, gantry, head and AMS by the model, the running print grown from its own file with the head where the plan says, parts named on hover and lit when an error is about them"
 }
