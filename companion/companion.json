@@ -1,7 +1,7 @@
 {
- "version": "0.8.88",
- "exe": "KadathCompanion-0.8.88.exe",
- "size": 52937728,
- "sha256": "902629d443e4090ab0b153c2e3f637acf901bc07cfa345c2d09eb02912520270",
- "notes": "Your phone's way to this computer from another network, mended: this computer and another Kadath with the same pairing (a Raspberry Pi) no longer throw each other off your broker, a printer's live state through the broker is only what changed (about twenty times less traffic), and Kadath's health says how that way stands."
+ "version": "0.8.89",
+ "exe": "KadathCompanion-0.8.89.exe",
+ "size": 52945396,
+ "sha256": "568dd0ade36039a8c874ba34fbf2b23a67e4182a1e13e37da4f8c6997272d381",
+ "notes": "This computer hands its messages (Claude's replies, the camera checks of a print) to your phone itself, over the Wi-Fi you share or your own broker, so ntfy is used only when the phone cannot be reached. Its own AI no longer piles up status requests when the computer is short of memory."
 }
