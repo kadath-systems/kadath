@@ -1,7 +1,7 @@
 {
- "version": "0.8.93",
- "exe": "KadathCompanion-0.8.93.exe",
- "size": 53001401,
- "sha256": "b7ff3a697864902faa45b00214d586934e892af4412249be10ed4c6620ff347c",
- "notes": "The phone's 3D view of a print read through this PC now shows the head: this PC sends each layer's moves as its turn comes, and a layer change reaches the phone at once."
+ "version": "0.8.94",
+ "exe": "KadathCompanion-0.8.94.exe",
+ "size": 53008020,
+ "sha256": "732c3886303a07581aa1f09c05da082e3b3078be3dfb1653302dc0343cbcd9ac",
+ "notes": "A print's start in 3D: on a P1S or P1P the head and the bed are shown where each stage really happens (scrubbing the nozzle, homing, probing the bed over the print, the vibration check, the prime line) instead of standing still."
 }
