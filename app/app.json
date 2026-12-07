@@ -1,8 +1,8 @@
 {
- "version": "0.136.2",
- "build": 2295,
- "apk": "kadath-0.136.2.apk",
- "size": 60520749,
- "sha256": "e073efd3f22f11bd0e514f9a10de19f6553b65d65d8321016dceecdf51f14550",
- "notes": "Your watch's 3D view of a print is now fed by the phone when no PC does it: over Bluetooth or the shared Wi-Fi, also with the app closed, once the app has seen the job on the printer's Wi-Fi or sent it itself. Away from home, a print read through your PC now shows the head moving."
+ "version": "0.136.3",
+ "build": 2296,
+ "apk": "kadath-0.136.3.apk",
+ "size": 60524773,
+ "sha256": "571004e93dbbed9592b45245c0a3bda2fdccedb45bfc4552b1ec17c52c89a6c1",
+ "notes": "A print's start in 3D: on a P1S or P1P the printer's page shows the head and the bed where each stage really happens (scrubbing the nozzle, homing, probing the bed over the print, the vibration check, the prime line) instead of standing still."
 }
