@@ -1,8 +1,8 @@
 {
- "version": "0.136.1",
- "build": 2294,
- "apk": "kadath-0.136.1.apk",
- "size": 60488029,
- "sha256": "71b3fb207fd4137f8123b6b63381a29c2b11f1d3986ac897dc2d58bfb9f5adc4",
- "notes": "The printer in 3D between jobs: the head and the bed where they were left (after a print, a home, a move), followed as they go; what the printer is doing in words before the first layer"
+ "version": "0.136.2",
+ "build": 2295,
+ "apk": "kadath-0.136.2.apk",
+ "size": 60520749,
+ "sha256": "e073efd3f22f11bd0e514f9a10de19f6553b65d65d8321016dceecdf51f14550",
+ "notes": "Your watch's 3D view of a print is now fed by the phone when no PC does it: over Bluetooth or the shared Wi-Fi, also with the app closed, once the app has seen the job on the printer's Wi-Fi or sent it itself. Away from home, a print read through your PC now shows the head moving."
 }
