@@ -1,7 +1,7 @@
 {
- "version": "0.8.92",
- "exe": "KadathCompanion-0.8.92.exe",
- "size": 53000099,
- "sha256": "08cfc15d4dbb389ee9909042fc41f09b2a7caceda9687f15952915b1ed5e7b06",
- "notes": "The 3D printer view after a print: the head parked and the bed lowered as the printer leaves them, the view keeps to the bed, a job's 3D data kept so it shows at once; home and move commands followed in 3D; what the printer is doing in words"
+ "version": "0.8.93",
+ "exe": "KadathCompanion-0.8.93.exe",
+ "size": 53001401,
+ "sha256": "b7ff3a697864902faa45b00214d586934e892af4412249be10ed4c6620ff347c",
+ "notes": "The phone's 3D view of a print read through this PC now shows the head: this PC sends each layer's moves as its turn comes, and a layer change reaches the phone at once."
 }
