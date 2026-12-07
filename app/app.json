@@ -1,8 +1,8 @@
 {
- "version": "0.136.0",
- "build": 2293,
- "apk": "kadath-0.136.0.apk",
- "size": 60480093,
- "sha256": "d83a126f09057b4648663f70253f7c8cea0e899520b9551a97edc425de5f98a0",
- "notes": "The printer in 3D on its page, by the controls: the print as it has grown from the job's own file, the layer in hand laid move by move, the head and the bed where they are, the AMS with your spools; parts named at a tap and lit on errors; three views and a screen of its own"
+ "version": "0.136.1",
+ "build": 2294,
+ "apk": "kadath-0.136.1.apk",
+ "size": 60488029,
+ "sha256": "71b3fb207fd4137f8123b6b63381a29c2b11f1d3986ac897dc2d58bfb9f5adc4",
+ "notes": "The printer in 3D between jobs: the head and the bed where they were left (after a print, a home, a move), followed as they go; what the printer is doing in words before the first layer"
 }
