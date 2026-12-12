@@ -1,7 +1,7 @@
 {
- "version": "0.8.96",
- "exe": "KadathCompanion-0.8.96.exe",
- "size": 53015374,
- "sha256": "40f9c41324d6a71bf49e6dce38a0de908c9a084f15a594acccef8853a962a114",
- "notes": "A night with too little memory for its brain still grows the seed model."
+ "version": "0.8.97",
+ "exe": "KadathCompanion-0.8.97.exe",
+ "size": 53023837,
+ "sha256": "51ae08f85b260b28a81624e28e17a5f51b66da65d777c9b73e5bb8d102fef8ca",
+ "notes": "The printer in 3D rebuilt: parts joined to the frame, rounded edges, shadows and reflections, a tube and cable that follow the head."
 }
