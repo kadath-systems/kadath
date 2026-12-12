@@ -1,7 +1,7 @@
 {
- "version": "0.8.94",
- "exe": "KadathCompanion-0.8.94.exe",
- "size": 53008020,
- "sha256": "732c3886303a07581aa1f09c05da082e3b3078be3dfb1653302dc0343cbcd9ac",
- "notes": "A print's start in 3D: on a P1S or P1P the head and the bed are shown where each stage really happens (scrubbing the nozzle, homing, probing the bed over the print, the vibration check, the prime line) instead of standing still."
+ "version": "0.8.95",
+ "exe": "KadathCompanion-0.8.95.exe",
+ "size": 53012388,
+ "sha256": "1468fe30e68d6dcc9cee1e214d5cbeb69c29201f99f419eb20d99baccf373e1f",
+ "notes": "Its own AI's night work begins with less memory left when nobody is at the computer; nights that pass without it are recorded and shown on Kadath's health card."
 }
